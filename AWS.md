@@ -1,7 +1,0 @@
-1. [VPC]()
-2. [EC2]()
-3. [IAM]()
-4. [EBS]()
-5. [ELB]()
-* [Tài liệu tham khảo](https://cafedev.vn/mien-phi-100-series-tu-hoc-aws-amazon-web-services-tu-co-ban-toi-nang-cao/)
-* [Tài liệu tham khảo](https://nerophung.github.io/)
