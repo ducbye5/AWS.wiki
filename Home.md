@@ -4,6 +4,8 @@
 4. [IAM](https://github.com/ducbye5/AWS/wiki/IAM)
 5. [EBS](https://github.com/ducbye5/AWS/wiki/EBS)
 6. [ELB](https://github.com/ducbye5/AWS/wiki/ELB)
+7. [S3](https://github.com/ducbye5/AWS/wiki/S3)
+8. [SQS](https://github.com/ducbye5/AWS/wiki/SQS)
 * [Tài liệu tham khảo](https://cafedev.vn/mien-phi-100-series-tu-hoc-aws-amazon-web-services-tu-co-ban-toi-nang-cao/)
 * [Tài liệu tham khảo](https://nerophung.github.io/)
 
