@@ -14,3 +14,10 @@
         * Khi Spot Instance dừng lại, tùy thuộc vào việc dừng lại này là do AWS hay do người dùng chủ động mà việc tính chi phí tiền sẽ khác nhau.
 4. Dedicated Hosts
     > Dedicated Hosts là option với mức giá cao nhất. AWS sẽ cung cấp cho người dùng một Server Vật Lí thực sự, với khả năng tính toán lớn. Người dùng có thể sử dụng những license sẵn có vể Server như VM, Window Server, Linux Enterprise Server, … Dedicated Hosts được sử dụng trong trường hợp mà ứng dụng không hỗ trợ môi trường máy ảo hoặc yêu cầu có một server vật lí. Ngoài ra người dùng có thể thuê server giống như On-demand Instances. Dedicated Hosts sẽ sẵn có cho những Family instances sau : C5, M5, R5, C5n, R5n, M5n
+
+### Một số loại instance
+- Standard instance mã M1: cân đối giữa năng lực tính toán và giá thành thấp
+- Standard instance mã M3: năng lực tính toán cao hơn M1, phù hợp ứng dụng yêu cầu nhiều memory và cpu
+- High memory instance: cung cấp nhiều memory, phù hợp ứng dngj có throw/push cao như database
+- High cpu instance: cung cấp nhiều cpu phù hợp ứng dụng có nhu cầu tính toán cao
+- Một số loại instance khác cho lưu trữ, tạo cluster
