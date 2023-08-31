@@ -1,5 +1,5 @@
-### EC2 là dịch vụ do AWS cung cấp, giúp bạn có thể nhanh chóng triển khai một server mới trên môi trường Cloud, ngoài ra có thể tùy chỉnh cấu hình của server theo như bạn mong muốn. Hệ thống có tính chịu lỗi cao và chi phí cần trả tùy thuộc vào lựa chọn thuê. Có những hình thức chi trả như sau
-1. Pricing model
+### EC2 là dịch vụ do AWS cung cấp, giúp bạn có thể nhanh chóng triển khai một server mới trên môi trường Cloud, ngoài ra có thể tùy chỉnh cấu hình của server theo như bạn mong muốn. Hệ thống có tính chịu lỗi cao và chi phí cần trả tùy thuộc vào lựa chọn thuê.
+1. Pricing model(hình thức trả phí)
 * On demand
     > người dùng chỉ cần trả số tiền cố định theo giờ, giây - dùng bao nhiêu trả bấy nhiêu
 * Reserved
