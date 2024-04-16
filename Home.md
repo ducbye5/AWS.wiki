@@ -10,9 +10,6 @@
 * [Tài liệu tham khảo](https://nerophung.github.io/)
 * [Tài liệu tham khảo](https://learn.awslibvn.com/#/course/aws-fundamental/lecture/ec2-life-cycle)
 
-### Quiz
-* [Exam test](https://data-flair.training/blogs/aws-quiz/)
-* [Exam test](https://photone.vn/)
 
 1. Trang hàng Việt Nam chất lượng cao: [https://cloudjourney.awsstudygroup.com/vi](https://l.facebook.com/l.php?u=https%3A%2F%2Fcloudjourney.awsstudygroup.com%2Fvi%3Ffbclid%3DIwAR1dPrz8gZfKGc2OKSWrJ1V4JHouXTY-jkriWRlEWosvTPlmvvy0U4XHl44&h=AT0XWfzM6fQ_x9ukQbyJx_7Ks_m40CXAbwuIwzKXTB1YdFE6ORSE7WZBF47j5KybfHjQ0Dt1X-o-lYFcdJLsJhLS9Heah9O08CX7wsz3wHdX1ywhvsQPWotZ8CJKqQaiH7gw&__tn__=-UK-R&c[0]=AT1we_TBi_Ldzp_FS9NFRrwwf_I90R2WSfcCIUhHggE-CUSm9y7_rKX-fPg1o74W2nXj7cUbb-oPZHrHo_etLAjkMBu3jExRDpJIan9H1rvXO6Z0wuAuSjPZf0PWYk9lM5BbaxdmJTGwNWOZvxGhuXJq9hUfLOQH6egWKlBCtrhrLGExzBj7ATEk2qpgXtkwsm8NFCgTfF2nbdmKzVnH5WHyaoE)
 2. BuildOn.aws blog: [https://buildon.aws](https://l.facebook.com/l.php?u=https%3A%2F%2Fbuildon.aws%2F%3Ffbclid%3DIwAR0gg_8Dv3SOjFjH0lI64utUOLaK80_dWbvmXbOl6rR4vw1iTUFYrvFsC_s&h=AT3JB_1S8-RSytM-2H3F3-TQ4Mr8hZoNLW8P78kGFk5AJaQkkZ0dABs8KLHNjPXnyyMllnSOYS0ZKI9sBR7CuPN5lve6jjgyFVQUE6gRdLnXL-iE3IW-A_twO1RORj09J6Lv&__tn__=-UK-R&c[0]=AT1we_TBi_Ldzp_FS9NFRrwwf_I90R2WSfcCIUhHggE-CUSm9y7_rKX-fPg1o74W2nXj7cUbb-oPZHrHo_etLAjkMBu3jExRDpJIan9H1rvXO6Z0wuAuSjPZf0PWYk9lM5BbaxdmJTGwNWOZvxGhuXJq9hUfLOQH6egWKlBCtrhrLGExzBj7ATEk2qpgXtkwsm8NFCgTfF2nbdmKzVnH5WHyaoE)
@@ -26,4 +23,8 @@
 10. AWS Code Samples: [https://github.com/aws-sample](https://l.facebook.com/l.php?u=https%3A%2F%2Fgithub.com%2Faws-sample%3Ffbclid%3DIwAR2W2Q6ZCYdYXldlgkPPUTiW_guxtLUePAbuW74KoGVHyBgkP83Q9BswHNE&h=AT3e_x8EwS3G77Geao7kRdrpgOgklqEFNMEi8z9uoWe4qLA15xJNSWl4lzuWP4Xz7bR7kt2J5BZc1P2JNOUnRH_u0u1McAMy4Hu80Nwchy0Dpycm7diKzar-w1rU02oSH5VY&__tn__=-UK-R&c[0]=AT1we_TBi_Ldzp_FS9NFRrwwf_I90R2WSfcCIUhHggE-CUSm9y7_rKX-fPg1o74W2nXj7cUbb-oPZHrHo_etLAjkMBu3jExRDpJIan9H1rvXO6Z0wuAuSjPZf0PWYk9lM5BbaxdmJTGwNWOZvxGhuXJq9hUfLOQH6egWKlBCtrhrLGExzBj7ATEk2qpgXtkwsm8NFCgTfF2nbdmKzVnH5WHyaoE)
 11. Cloud Quest: [https://explore.skillbuilder.aws/.../play-cloud-quest...](https://explore.skillbuilder.aws/learn/course/11458/play/42651/play-cloud-quest-cloud-practitioner?fbclid=IwAR04_yj9i1IfLpAmq-GYn-QhLNnMmvkwYcG8w9w5z8fTOjoIl26X6TlUE6s)
 11. MLU (Machine Learning University) Explain: [https://mlu-explain.github.io](https://mlu-explain.github.io/?fbclid=IwAR2qOqq4rcHoZ5Gfnuyu56gd9pNeqFgViea6AbAFBd0VR_Maz368XTqGWw4)
+
+### Quiz
+* [Exam test](https://data-flair.training/blogs/aws-quiz/)
+* [Exam test](https://photone.vn/)
 
